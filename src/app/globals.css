@@ -34,14 +34,6 @@ a { color: inherit; text-decoration: none; }
 button { font: inherit; }
 button, a { -webkit-tap-highlight-color: transparent; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
-.has-custom-cursor, .has-custom-cursor * { cursor: none !important; }
-.custom-cursor { position: fixed; inset: 0; z-index: 1000; pointer-events: none; opacity: 0; transition: opacity .15s ease; }
-.custom-cursor.is-visible { opacity: 1; }
-.cursor-dot, .cursor-ring { position: absolute; top: 0; left: 0; display: block; border-radius: 50%; will-change: transform; }
-.cursor-dot { width: 7px; height: 7px; background: var(--accent); box-shadow: 0 0 0 3px var(--background); }
-.cursor-ring { width: 31px; height: 31px; border: 1px solid var(--accent); background: color-mix(in srgb, var(--accent) 7%, transparent); transition: width .2s ease, height .2s ease, background .2s ease; }
-.custom-cursor.is-hovering .cursor-ring { width: 45px; height: 45px; background: color-mix(in srgb, var(--accent) 14%, transparent); }
-.custom-cursor.is-pressed .cursor-ring { width: 24px; height: 24px; }
 .container { width: min(100% - clamp(40px, 7vw, 96px), 1200px); margin-inline: auto; }
 .skip-link { position: fixed; left: 16px; top: -100px; z-index: 1000; padding: 12px 16px; background: var(--accent); color: var(--button-text); }
 .skip-link:focus { top: 16px; }
@@ -241,3 +233,13 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .academic-doc dt{font-weight:700;margin-top:12px}
 .academic-doc a{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
 .academic-doc nav{display:flex;gap:20px;flex-wrap:wrap;margin-block:24px}
+/* Editorial refinements: balanced headings, readable measures, mobile type. */
+h1, h2, h3 { text-wrap: balance; }
+p, li, figcaption { text-wrap: pretty; }
+.about-copy, .contact-section > .container > p:not(.eyebrow), .not-found p:not(.eyebrow) { max-width: 70ch; }
+.hero-position, .section-description { text-wrap: pretty; }
+@media (max-width: 700px) {
+  .case-prose, .about-copy { font-size: 16px; line-height: 1.75; }
+  .case-section h2 { font-size: clamp(34px, 8vw, 48px); }
+  .project-info { gap: 14px; }
+}

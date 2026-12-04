@@ -26,7 +26,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <a className="skip-link" href="#conteudo">Pular para o conteúdo</a>
         <SiteHeader />
         {children}
-      </body>
+      {/* impeccable-live-start */}
+<script src="http://localhost:8400/live.js?token=c062ebce-97a3-4570-9af3-078c4ae3f06b"></script>
+{/* impeccable-live-end */}
+</body>
     </html>
   );
 }
