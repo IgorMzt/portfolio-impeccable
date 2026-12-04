@@ -1,0 +1,2 @@
+# Contexto do produto
+Portfólio real de Igor Mazeti, estudante de ADS, com foco em Dados e BI e projetos DataVision e Gym OS. Público: recrutadores, docentes e pessoas interessadas nos projetos. Objetivo: localizar projetos, entender o papel do autor e acessar currículos e contatos. A revisão acadêmica é uma cópia isolada; não alterar o site oficial nem as informações factuais. Preservar conteúdo, imagens, links e tema claro/escuro.

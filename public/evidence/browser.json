@@ -1,0 +1,182 @@
+[
+  {
+    "version": "v1",
+    "page": "home",
+    "width": 375,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 375,
+    "errors": []
+  },
+  {
+    "version": "v1",
+    "page": "home",
+    "width": 1280,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1280,
+    "errors": []
+  },
+  {
+    "version": "v1",
+    "page": "datavision",
+    "width": 375,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 375,
+    "errors": []
+  },
+  {
+    "version": "v1",
+    "page": "datavision",
+    "width": 1280,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1280,
+    "errors": []
+  },
+  {
+    "version": "v1",
+    "page": "gym-os",
+    "width": 375,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 375,
+    "errors": []
+  },
+  {
+    "version": "v1",
+    "page": "gym-os",
+    "width": 1280,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1280,
+    "errors": []
+  },
+  {
+    "version": "v1",
+    "page": "404",
+    "width": 375,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 375,
+    "errors": []
+  },
+  {
+    "version": "v1",
+    "page": "404",
+    "width": 1280,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1280,
+    "errors": []
+  },
+  {
+    "version": "v2",
+    "page": "home",
+    "width": 375,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 375,
+    "errors": []
+  },
+  {
+    "version": "v2",
+    "page": "home",
+    "width": 1280,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1280,
+    "errors": []
+  },
+  {
+    "version": "v2",
+    "page": "datavision",
+    "width": 375,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 375,
+    "errors": []
+  },
+  {
+    "version": "v2",
+    "page": "datavision",
+    "width": 1280,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1280,
+    "errors": []
+  },
+  {
+    "version": "v2",
+    "page": "gym-os",
+    "width": 375,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 375,
+    "errors": []
+  },
+  {
+    "version": "v2",
+    "page": "gym-os",
+    "width": 1280,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1280,
+    "errors": []
+  },
+  {
+    "version": "v2",
+    "page": "404",
+    "width": 375,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 375,
+    "errors": []
+  },
+  {
+    "version": "v2",
+    "page": "404",
+    "width": 1280,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1280,
+    "errors": []
+  },
+  {
+    "version": "v2",
+    "page": "catalogo",
+    "width": 375,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 375,
+    "errors": []
+  },
+  {
+    "version": "v2",
+    "page": "catalogo",
+    "width": 1280,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1280,
+    "errors": []
+  },
+  {
+    "version": "v2",
+    "page": "registros",
+    "width": 375,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 375,
+    "errors": []
+  },
+  {
+    "version": "v2",
+    "page": "registros",
+    "width": 1280,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1280,
+    "errors": []
+  }
+]

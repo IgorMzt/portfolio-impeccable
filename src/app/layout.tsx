@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, JetBrains_Mono, Space_Grotesk } from "next/font/google";
 import { SiteHeader } from "@/components/site-header";
-import { CustomCursor } from "@/components/custom-cursor";
 import { siteOrigin } from "@/lib/site-url";
 import "./globals.css";
 
@@ -26,7 +25,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <body className={`${display.variable} ${body.variable} ${mono.variable}`}>
         <a className="skip-link" href="#conteudo">Pular para o conteúdo</a>
         <SiteHeader />
-        <CustomCursor />
         {children}
       </body>
     </html>

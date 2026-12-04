@@ -22,7 +22,7 @@ export function DataVisionCaseStudy() {
         <p className="eyebrow">01 / DADOS · PLATAFORMA WEB</p>
         <h1>DataVision<span>.</span></h1>
         <p>Uma plataforma de análise de dados que transforma arquivos tabulares em indicadores e painéis interativos.</p>
-        <a className="button button-primary case-repo-link" href="https://github.com/IgorMzt/DataVision" target="_blank" rel="noopener noreferrer">Ver repositório no GitHub <span aria-hidden="true"><ArrowIcon /></span></a>
+        <a className="button button-primary case-repo-link" href="https://github.com/IgorMzt/DataVision" target="_blank" rel="noopener noreferrer">Ver código do projeto no GitHub <span aria-hidden="true"><ArrowIcon /></span></a>
       </header>
 
       <figure className="case-image case-image-hero">

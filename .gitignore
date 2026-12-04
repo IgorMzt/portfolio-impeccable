@@ -5,3 +5,5 @@ out
 .env*
 !.env.example
 AGENTS.md
+
+.agents/

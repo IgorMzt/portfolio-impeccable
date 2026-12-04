@@ -1,0 +1,8 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+Downloading impeccable skills...
+Installed impeccable into: .agents (project)
+
+Done! Now type /impeccable init in your AI coding agent's chat (not in this terminal) to set up design context.
+
+0

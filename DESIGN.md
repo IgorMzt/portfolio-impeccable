@@ -1,0 +1,2 @@
+# Sistema visual
+Preservar as cores e identidade da v1. Escuro: fundo #080b12, superfície #111d35, texto #f8fafc, auxiliar #a8b4c7, ação #3b82f6. Claro: fundo #f7f9fc, superfície #dcebff, texto #0a1425, auxiliar #536477, ação #175cd3. Tokens em globals.css. Tipografia Space Grotesk (display), Inter (corpo), JetBrains Mono (metadados). Layout fluido até 1200px; mobile em uma coluna. Revisão: títulos flexíveis, menor espaço vertical, imagens completas, alvos de 44px, foco de 3px, cursor nativo. Não modificar conteúdo factual.

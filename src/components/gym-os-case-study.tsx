@@ -21,7 +21,7 @@ export function GymOSCaseStudy() {
         <p className="eyebrow">02 / GESTÃO · PLATAFORMA WEB</p>
         <h1>Gym OS<span>.</span></h1>
         <p>Um sistema de gestão de academias que conecta a operação administrativa ao controle de acesso e aos pagamentos.</p>
-        <a className="button button-primary case-repo-link" href="https://github.com/IgorMzt/Gym-Os" target="_blank" rel="noopener noreferrer">Ver repositório no GitHub <span aria-hidden="true"><ArrowIcon /></span></a>
+        <a className="button button-primary case-repo-link" href="https://github.com/IgorMzt/Gym-Os" target="_blank" rel="noopener noreferrer">Ver código do projeto no GitHub <span aria-hidden="true"><ArrowIcon /></span></a>
       </header>
 
       <div className="gym-case-visual" aria-hidden="true"><span className="gym-case-label">GYM OS / 02</span><div className="gym-case-symbol"><span>G</span></div><span className="gym-case-caption">GESTÃO · ACESSO · FINANCEIRO</span></div>
